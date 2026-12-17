@@ -27,3 +27,5 @@ En ambos casos, tus datos de navegación —títulos, URLs, lo que buscás— NU
 
 4. 🎛️ Control total, diseño nativo
 Un interruptor dentro del propio buscador te deja activar o desactivar la IA cuando quieras: apagada, la búsqueda sigue funcionando por palabra clave y no se descarga ni ejecuta ningún modelo. Mientras el modelo se descarga, una barra de progreso discreta te muestra el avance. Todo esto dentro de una interfaz en Modo Oscuro elegante y minimalista que no satura tu pantalla.
+
+☕ ¿Te sirve Tab Wind? Es gratis y lo desarrollo en mi tiempo libre. Si querés apoyarlo: https://ko-fi.com/P3E02CKLD5

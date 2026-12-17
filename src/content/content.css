@@ -1,4 +1,4 @@
-inter:host {
+:host {
     all: initial;
     /* Reset all inherited properties */
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -194,6 +194,29 @@ ul::-webkit-scrollbar-thumb {
     width: 0%;
     background: #1d4ed8;
     transition: width 0.3s ease;
+}
+
+#footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 16px;
+    border-top: 1px solid #333;
+    font-size: 11px;
+    color: #555;
+}
+
+/* Text only, no ko-fi.com badge: the palette runs inside every page, where a
+   remote image would ping a third party on each open and is blocked outright
+   by strict page CSPs. */
+#support-link {
+    color: #666;
+    text-decoration: none;
+    transition: color 0.15s;
+}
+
+#support-link:hover {
+    color: #29abe0;
 }
 
 li.empty {

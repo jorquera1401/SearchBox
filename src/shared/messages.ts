@@ -38,7 +38,8 @@ export type BackgroundRequest =
     | { action: 'semantic-init' }
     | { action: 'semantic-rank'; query: string; tabs: TabRef[] }
     | { action: 'ai-enabled-get' }
-    | { action: 'ai-enabled-set'; enabled: boolean };
+    | { action: 'ai-enabled-set'; enabled: boolean }
+    | { action: 'open-support' };
 
 export interface BackgroundResponses {
     'switch-tab': { status: 'ok' };
@@ -48,6 +49,7 @@ export interface BackgroundResponses {
     'semantic-rank': { results: RankedTab[]; cutoff: number };
     'ai-enabled-get': { enabled: boolean };
     'ai-enabled-set': { status: 'ok' };
+    'open-support': { status: 'ok' };
 }
 
 export type BackgroundAction = BackgroundRequest['action'];
