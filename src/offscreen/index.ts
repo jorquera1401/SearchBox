@@ -8,9 +8,9 @@ import {
     type TabRef,
 } from '../shared/messages';
 import { embed, getStatus, loadModel, runExclusive } from './embedder';
-import { MODEL } from './models';
-import { computeCutoff } from './relevance';
-import { cacheKey, dot, embeddingText, vectorCache } from './vectorCache';
+import { MEAN_QUERY, MODEL } from './models';
+import { centredScores, computeCutoff } from './relevance';
+import { cacheKey, embeddingText, vectorCache } from './vectorCache';
 
 /** Embeds any tabs missing from the cache. Returns how many were computed. */
 async function embedTabs(tabs: TabRef[]): Promise<number> {
@@ -35,21 +35,26 @@ async function embedTabs(tabs: TabRef[]): Promise<number> {
     return missing.length;
 }
 
-/** Scores every tab, best first. Unfiltered: the caller applies the threshold. */
+/**
+ * Scores every tab, best first. Unfiltered: the caller applies the threshold.
+ * Scores are centred cosines (see relevance.ts), roughly -0.2 to 0.5.
+ */
 async function rank(query: string, tabs: TabRef[]): Promise<RankedTab[]> {
     await embedTabs(tabs);
 
     const [queryVec] = await embed([MODEL.queryPrefix + query]);
 
-    const scored: RankedTab[] = [];
+    const ids: number[] = [];
+    const vectors: Float32Array[] = [];
     for (const tab of tabs) {
         const vec = vectorCache.get(cacheKey(tab.title, tab.url));
         if (!vec) continue;
-        scored.push({ id: tab.id, score: dot(queryVec, vec) });
+        ids.push(tab.id);
+        vectors.push(vec);
     }
 
-    scored.sort((a, b) => b.score - a.score);
-    return scored;
+    const scores = centredScores(queryVec, vectors, MEAN_QUERY);
+    return ids.map((id, i) => ({ id, score: scores[i] })).sort((a, b) => b.score - a.score);
 }
 
 function fail(e: unknown): { ok: false; error: string } {

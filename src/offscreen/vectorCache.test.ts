@@ -15,9 +15,27 @@ function unitVector(seed: number): Float32Array {
 }
 
 describe('embeddingText', () => {
-    it('keeps the bare domain and drops path noise', () => {
+    it('turns the host into words and drops path IDs and query strings', () => {
         const text = embeddingText('Cómo hacer pan', 'https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=PLab');
-        expect(text).toBe('Cómo hacer pan youtube.com');
+        expect(text).toBe('Cómo hacer pan, youtube');
+    });
+
+    it('strips unread counters and a trailing site name', () => {
+        expect(embeddingText('(5) Feed | LinkedIn', 'https://www.linkedin.com/feed/')).toBe('Feed, linkedin, feed');
+    });
+
+    it('keeps a leading segment, which is usually the subject', () => {
+        expect(embeddingText('Colo-Colo | Sitio Oficial', 'https://www.colocolo.cl/')).toBe(
+            'Colo-Colo - Sitio Oficial, colocolo'
+        );
+    });
+
+    it('keeps up to four meaningful path words', () => {
+        const text = embeddingText(
+            'javascript - How to use debounce with React hooks? - Stack Overflow',
+            'https://stackoverflow.com/questions/54666401/how-to-use-throttle-or-debounce-with-react-hook'
+        );
+        expect(text).toBe('javascript - How to use debounce with React hooks?, stackoverflow, questions how use throttle');
     });
 
     it('survives URLs with no usable host', () => {
