@@ -13,7 +13,7 @@ const STORAGE_PREFIX = 'tabwind-vector-cache:';
 // Bump when embeddingText changes: cacheKey is title+url, so without this the
 // stored vectors would still match their key while being computed from
 // different text — stale in a way nothing else would catch.
-const TEXT_VERSION = 'v2';
+const TEXT_VERSION = 'v3';
 const PERSIST_DEBOUNCE_MS = 5000;
 
 /**
@@ -25,18 +25,66 @@ export function cacheKey(title: string | undefined, url: string | undefined): st
     return `${url || ''}\u0000${title || ''}`;
 }
 
+/** Host labels that are never the site's name. */
+const GENERIC_HOST_LABELS = new Set(['www', 'com', 'org', 'net', 'co', 'gob', 'gov', 'edu', 'ac', 'app', 'm']);
+const PATH_STOPWORDS = new Set(['html', 'htm', 'php', 'aspx', 'index', 'edit', 'watch', 'view', 'www', 'en', 'es', 'us', 'cl', 'dp', 'gz']);
+const MAX_PATH_WORDS = 4;
+
+const squash = (s: string) => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+
 /**
- * Title plus bare domain. Path segments are mostly IDs and query parameters:
- * they carry no meaning but half the tokens, diluting the title that does.
+ * "{title}, {host words}, {path words}", e.g. "Facturación 2026, docs google,
+ * spreadsheets". Chosen by eval/ (raw MRR 64.8 -> 80.7 over plain title+host):
+ *
+ * - Host words are the hostname without www, TLD or dots. A raw hostname
+ *   tokenises into fragments like ".com" that pull every tab of a site
+ *   together and turn short titles into hubs that match any query.
+ * - The title loses unread counters and a trailing segment that only restates
+ *   the site (" - YouTube", " | LinkedIn"). Never a leading one: in
+ *   "Colo-Colo | Sitio Oficial" that is the subject.
+ * - Path words are slugs only: anything with a digit, IDs and file extensions
+ *   are dropped. Four at most; more dilutes the title.
  */
 export function embeddingText(title: string | undefined, url: string | undefined): string {
     let host = '';
+    let path = '';
     try {
-        host = new URL(url || '').hostname.replace(/^www\./, '');
+        const parsed = new URL(url || '');
+        // about:blank would otherwise contribute "blank" as a path word.
+        if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
+            host = parsed.hostname.replace(/^www\./, '');
+            path = decodeURIComponent(parsed.pathname);
+        }
     } catch {
-        // chrome://, about:blank and similar have no useful host.
+        // Malformed URLs or escapes: title only.
     }
-    return `${(title || '').slice(0, 200)} ${host}`.trim();
+
+    const labels = host.split('.');
+    if (labels.length > 1) labels.pop();
+    const hostWords = labels.filter((l) => l && !GENERIC_HOST_LABELS.has(l) && !/^\d+$/.test(l));
+
+    let text = (title || '').replace(/\(\d+\+?\)/g, ' ').replace(/\s+/g, ' ').trim();
+    const parts = text.split(/\s+[|\-–—·]\s+/);
+    if (parts.length > 1) {
+        const last = squash(parts[parts.length - 1]);
+        const isSite =
+            last &&
+            (squash(host).includes(last) || hostWords.some((w) => w.length >= 3 && last.includes(squash(w))));
+        if (isSite) parts.pop();
+        text = parts.join(' - ');
+    }
+
+    const words: string[] = [];
+    for (const token of path.split(/[\/\-_.+,;=~]+/)) {
+        if (words.length >= MAX_PATH_WORDS) break;
+        if (!/^\p{L}{3,20}$/u.test(token) || PATH_STOPWORDS.has(token.toLowerCase())) continue;
+        if ((token.match(/\p{Ll}\p{Lu}/gu) || []).length > 1) continue; // random IDs: aBcDeF
+        if (token.length > 6 && !/[aeiouáéíóú]/i.test(token)) continue; // consonant soup
+        const word = token.toLowerCase();
+        if (!words.includes(word)) words.push(word);
+    }
+
+    return [text.slice(0, 200), hostWords.join(' '), words.join(' ')].filter(Boolean).join(', ');
 }
 
 /** Cosine similarity, valid because the stored vectors are normalised. */
