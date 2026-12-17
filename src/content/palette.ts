@@ -29,6 +29,8 @@ export class Palette {
     private openTabs: TabData[] = [];
     private selectedIndex = 0;
     private debounceTimer: ReturnType<typeof setTimeout> | undefined;
+    /** What had focus in the page before the palette opened, to hand it back. */
+    private previousFocus: Element | null = null;
 
     constructor() {
         document.getElementById(HOST_ID)?.remove();
@@ -110,6 +112,15 @@ export class Palette {
 
         this.input.addEventListener('keydown', (e) => this.onKeyDown(e));
 
+        // Keystrokes must not leave the palette. Crossing the shadow boundary
+        // they are retargeted to the host <div>, so page shortcut handlers see
+        // no text field and act on them. Measured on github.com: typing
+        // "stack" left "ac" in the box, as "s" and "t" opened GitHub's search
+        // and file finder and "k" moved focus into the file list.
+        for (const type of ['keydown', 'keypress', 'keyup'] as const) {
+            this.overlay.addEventListener(type, (e) => e.stopPropagation());
+        }
+
         // href is kept for the hover preview and middle-click; a plain click
         // goes through the background, see 'open-support'.
         const support = this.host.shadowRoot?.getElementById('support-link') as HTMLAnchorElement | null;
@@ -162,20 +173,36 @@ export class Palette {
         // First signal of intent; on script load this would fire in every tab.
         if (this.aiStatus.isEnabled) void this.semantic.init();
 
+        const active = document.activeElement;
+        this.previousFocus = active === this.host ? null : active;
+
         this.overlay.classList.add('visible');
         this.host.style.pointerEvents = 'auto';
         this.input.value = '';
         this.selectedIndex = 0;
         this.search();
 
-        requestAnimationFrame(() => this.input.focus());
-        setTimeout(() => this.input.focus(), 100);
+        // Guarded: closing within these frames must not pull focus back into
+        // the hidden palette.
+        const focusInput = () => {
+            if (this.isOpen) this.input.focus();
+        };
+        requestAnimationFrame(focusInput);
+        setTimeout(focusInput, 100);
     }
 
     private close(): void {
         this.overlay.classList.remove('visible');
         this.host.style.pointerEvents = 'none';
         clearTimeout(this.debounceTimer);
+
+        // Focus left on the hidden input would keep swallowing every keystroke
+        // (see wireEvents), so the page's own shortcuts would stay dead until
+        // the user clicked somewhere.
+        (this.host.shadowRoot?.activeElement as HTMLElement | null)?.blur();
+        const previous = this.previousFocus;
+        this.previousFocus = null;
+        if (previous instanceof HTMLElement && previous.isConnected) previous.focus({ preventScroll: true });
     }
 
     /**

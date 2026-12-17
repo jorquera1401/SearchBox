@@ -132,6 +132,13 @@ user was a real bug once.
 
 ## Gotchas already paid for
 
+- Key events leaving the palette's shadow root are retargeted to the host
+  `<div>`, so page shortcut handlers see no text field and act on them: on
+  GitHub, typing "stack" left "ac" in the box. The overlay stops keydown,
+  keypress and keyup from propagating, and `close()` hands focus back, or the
+  hidden input would keep swallowing the page's keys. Synthetic `type` input
+  in browser tools skips keydown and hides this; test with real key presses.
+
 - A content script's `localStorage` belongs to the **host page**. Extension
   state goes in `chrome.storage`, or the setting becomes per-site.
 - `chrome.offscreen.createDocument` throws if called concurrently, and
