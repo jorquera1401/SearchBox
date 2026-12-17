@@ -4,7 +4,7 @@
 
 ## 1. Preparación
 
-- **Manifest**: Versión `1.2.0` y descripción limpia.
+- **Manifest**: Versión mayor que la publicada y descripción limpia. Para actualizar una extensión ya publicada, ver la Sección 8.
 - **Privacidad**: `PRIVACY.md` está actualizado con la descarga del modelo.
 - **Paquete**: Genera `dist.zip` desde cero antes de cada envío:
 
@@ -70,3 +70,31 @@ Este es el punto que más mira la revisión. Describe el funcionamiento con prec
 **Sobre la política de código remoto (Remote Hosted Code):** la extensión **no la incumple**. Lo que se descarga son ficheros de pesos `.onnx`, que son **datos**, no código ejecutable. Todo el código —incluido el runtime WASM de ONNX Runtime— viaja dentro del paquete y se ejecuta desde `chrome-extension://`. Por eso el `.zip` pesa 6.7 MB en lugar de unos pocos KB: empaquetar ese runtime es precisamente lo que mantiene la extensión conforme.
 
 Si el revisor pregunta por la conexión de red, la respuesta corta es: *"One-time download of public model weights (data, not code) from the HuggingFace CDN. No user data is transmitted."*
+
+---
+
+## 8. Publicar una actualización
+
+La tienda rechaza un paquete cuya versión no sea mayor que la publicada.
+
+1. **Rama de release** desde `develop` (ver `CONTRIBUTING.md`):
+   ```bash
+   git switch develop && git pull && git switch -c release/X.Y.Z
+   ```
+2. **Subir la versión** en los tres lugares: `npm version X.Y.Z --no-git-tag-version` cambia `package.json` y `package-lock.json`, y `manifest.json` se edita a mano. Anotar los cambios en `CHANGELOG.md`.
+3. **Compilar y empaquetar** con la versión de Node del proyecto:
+   ```bash
+   nvm use && npm ci && npm test && npm run typecheck
+   npm run build
+   rm -f dist.zip && cd dist && zip -rq ../dist.zip . -x ".vite/*" && cd ..
+   ```
+   Cargar `dist/` descomprimido en `chrome://extensions` y probarlo antes de subirlo.
+4. **En el Developer Dashboard**, abrir el elemento ya publicado (no "Nuevo elemento"):
+   - En **Paquete** (*Package*), elegir **Subir paquete nuevo** (*Upload new package*) y subir `dist.zip`.
+   - Si cambió el texto de la ficha, actualizar la **Ficha de la tienda** (*Store listing*) con `store-assets/store-description-es.md`.
+   - Si no cambiaron los permisos, la sección de privacidad no necesita cambios.
+   - Hacer clic en **Enviar para revisión** (*Submit for review*).
+5. **Cerrar la release**:
+   - Mergear el PR de `release/X.Y.Z` a `master`.
+   - Crear el tag `vX.Y.Z` sobre `master`.
+   - Volver a mergear `master` en `develop`, para que el cambio de versión también quede ahí.

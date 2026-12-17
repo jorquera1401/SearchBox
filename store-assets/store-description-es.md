@@ -16,6 +16,8 @@ Está diseñada para ser "Keyboard First" (prioridad al teclado).
 
 Presiona Cmd + Shift + L (o Ctrl + Shift + L en Windows) para abrir el buscador al instante.
 Usa las flechas para navegar y Enter para saltar a la pestaña.
+Las pestañas que usaste más recientemente aparecen primero: abrir el buscador y presionar Enter te devuelve a la pestaña anterior, como Alt+Tab.
+La búsqueda perdona errores de tipeo ("githbu" encuentra GitHub), ignora los acentos ("facturacion" encuentra "Facturación") y acepta varias palabras en cualquier orden.
 Todo el proceso toma milisegundos, eliminando la fricción de buscar manualmente con el mouse entre docenas de pestañas pequeñas.
 
 3. 🛡️ Privacidad Total (IA en el dispositivo)
