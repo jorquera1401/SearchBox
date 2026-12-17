@@ -87,13 +87,8 @@
         </div>
     </div>
 
-    <script>
-        // Detection for Mac vs others
-        const isMac = navigator.platform.toUpperCase().indexOf('MAC') >= 0;
-        if (!isMac) {
-            document.getElementById('shortcut-display').textContent = 'Ctrl + Shift + L';
-        }
-    </script>
+    <!-- External file: MV3's extension CSP blocks inline scripts outright. -->
+    <script src="welcome.js"></script>
 </body>
 
 </html>
