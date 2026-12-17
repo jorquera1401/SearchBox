@@ -9,7 +9,7 @@ Aquí tienes las razones principales por las que esta herramienta mejora tu nave
 ¿Alguna vez perdiste una pestaña porque no recordabas el título exacto?
 
 Sin Tab Wind: Buscas "GitHub" y solo encuentras pestañas que dicen "GitHub".
-Con Tab Wind: Puedes escribir conceptos vagos como "código", "red social" o "noticias", y el modelo de IA integrado encontrará la pestaña correcta (por ejemplo, relacionando "código" con tu pestaña de GitHub o Stack Overflow), incluso si esa palabra no está en el título. El modelo también distingue una palabra a medio escribir de una búsqueda real, así que no te devuelve resultados al azar mientras todavía estás tipeando.
+Con Tab Wind: Puedes escribir conceptos vagos como "código", "red social" o "noticias", y el modelo de IA integrado encontrará la pestaña correcta (por ejemplo, relacionando "código" con tu pestaña de GitHub o Stack Overflow), incluso si esa palabra no está en el título. También funciona entre idiomas: "budget" encuentra una pestaña titulada "Presupuesto mensual". El modelo también distingue una palabra a medio escribir de una búsqueda real, así que no te devuelve resultados al azar mientras todavía estás tipeando.
 
 2. ⚡️ Velocidad y Flujo de Trabajo
 Está diseñada para ser "Keyboard First" (prioridad al teclado).

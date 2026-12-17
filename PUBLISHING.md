@@ -91,7 +91,7 @@ La tienda rechaza un paquete cuya versión no sea mayor que la publicada.
    Cargar `dist/` descomprimido en `chrome://extensions` y probarlo antes de subirlo.
 4. **En el Developer Dashboard**, abrir el elemento ya publicado (no "Nuevo elemento"):
    - En **Paquete** (*Package*), elegir **Subir paquete nuevo** (*Upload new package*) y subir `dist.zip`.
-   - Si cambió el texto de la ficha, actualizar la **Ficha de la tienda** (*Store listing*) con `store-assets/store-description-es.md`.
+   - Si cambió el texto de la ficha, actualizar la **Ficha de la tienda** (*Store listing*) con `store-assets/store-description-es.md` y, para el inglés, `store-description-en.md`.
    - Si no cambiaron los permisos, la sección de privacidad no necesita cambios.
    - Hacer clic en **Enviar para revisión** (*Submit for review*).
 5. **Cerrar la release**:
