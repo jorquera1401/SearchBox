@@ -1,4 +1,4 @@
-inter:host {
+:host {
     all: initial;
     /* Reset all inherited properties */
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
