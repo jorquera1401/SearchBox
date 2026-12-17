@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          # Same file nvm reads locally, so CI and dev resolve the same LTS line
+          # and the same npm (which decides how package-lock.json is written).
+          node-version-file: .nvmrc
+          # Without this, a runner's cached 26.x satisfies "26" even when it
+          # predates a security release (measured: 26.13.1 instead of 26.15.0).
+          check-latest: true
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run typecheck
+
+      - run: npm test
+
+      - run: npm run build
