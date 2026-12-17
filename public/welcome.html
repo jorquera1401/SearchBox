@@ -59,6 +59,33 @@
             margin-top: 30px;
         }
 
+        .support {
+            margin-top: 30px;
+        }
+
+        .support p {
+            font-size: 0.95rem;
+            margin-bottom: 12px;
+        }
+
+        .kofi {
+            display: inline-block;
+            height: 36px;
+            line-height: 36px;
+            padding: 0 18px;
+            border-radius: 8px;
+            background: #29abe0;
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: background 0.15s;
+        }
+
+        .kofi:hover {
+            background: #1f93c4;
+        }
+
         .footer {
             margin-top: 40px;
             font-size: 0.8rem;
@@ -80,6 +107,16 @@
         <div class="note">
             Tip: If the shortcut doesn't work, ensure it's not being used by another extension in
             <br><code>chrome://extensions/shortcuts</code>
+        </div>
+
+        <div class="support">
+            <p>Enjoying Tab Wind? It's free and built in my spare time.</p>
+            <!-- Styled locally instead of the hotlinked ko-fi.com badge: the page
+                 would otherwise contact a third party on open, contradicting
+                 PRIVACY.md. Nothing is loaded until the user clicks. -->
+            <a class="kofi" href="https://ko-fi.com/P3E02CKLD5" target="_blank" rel="noopener noreferrer">
+                ☕ Buy Me a Coffee at ko-fi.com
+            </a>
         </div>
 
         <div class="footer">

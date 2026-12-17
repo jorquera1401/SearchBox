@@ -1,5 +1,6 @@
 // Service worker entry point: wiring only.
 
+import { SUPPORT_URL } from '../shared/links';
 import { logger } from '../shared/logger';
 import {
     isOffscreenMessage,
@@ -93,6 +94,13 @@ chrome.runtime.onMessage.addListener((message: BackgroundRequest, _sender, sendR
                 if (message.enabled) scheduleWarm();
                 sendResponse({ status: 'ok' });
             });
+            return true;
+
+        case 'open-support':
+            // Opened here rather than by the link itself: the page hosting the
+            // palette never sees the navigation, and the URL is fixed on this
+            // side, so a content script cannot be used to open arbitrary ones.
+            void chrome.tabs.create({ url: SUPPORT_URL }).then(() => sendResponse({ status: 'ok' }));
             return true;
     }
 

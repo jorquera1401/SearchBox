@@ -75,6 +75,12 @@ Open the Tab Wind search (`Ctrl + Shift + O`).
 - **CRXJS**: Vite plugin for Chrome Extensions.
 - **Chrome Built-in AI**: accessing `window.ai` and `window.ai.embedding`.
 
+## ☕ Support
+
+Tab Wind is free and built in my spare time. If it saves you some tab-hunting, you can support it here:
+
+<a href='https://ko-fi.com/P3E02CKLD5' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi3.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+
 ## 📄 License
 
 Private / Internal Use.

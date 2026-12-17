@@ -3,6 +3,7 @@
 // State that used to be loose closure variables (open tabs, selection, debounce
 // handle) are instance fields here, so nothing outside can reach in and mutate.
 
+import { SUPPORT_URL } from '../shared/links';
 import { logger } from '../shared/logger';
 import { sendToBackground, type TabData } from '../shared/messages';
 import { AiStatusUi } from './aiStatus';
@@ -108,6 +109,18 @@ export class Palette {
         });
 
         this.input.addEventListener('keydown', (e) => this.onKeyDown(e));
+
+        // href is kept for the hover preview and middle-click; a plain click
+        // goes through the background, see 'open-support'.
+        const support = this.host.shadowRoot?.getElementById('support-link') as HTMLAnchorElement | null;
+        if (support) {
+            support.href = SUPPORT_URL;
+            support.addEventListener('click', (e) => {
+                e.preventDefault();
+                void sendToBackground({ action: 'open-support' });
+                this.close();
+            });
+        }
     }
 
     private onKeyDown(e: KeyboardEvent): void {
