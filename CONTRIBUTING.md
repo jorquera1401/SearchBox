@@ -39,6 +39,13 @@ plain git.
   `typecheck`, `test`, and `build` on every push and every PR — this is
   what actually gates a PR being mergeable, independent of the local hook.
 
+## Node version
+
+The project pins Node's active LTS line in [`.nvmrc`](.nvmrc), and CI reads the
+same file. Run `nvm use` in the repo before installing. Install with `npm ci`:
+it installs exactly what `package-lock.json` records, where `npm install` may
+rewrite it.
+
 ## Typical flow
 
 ```bash
