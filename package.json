@@ -16,15 +16,23 @@
     "author": "",
     "license": "ISC",
     "devDependencies": {
-        "@crxjs/vite-plugin": "^2.0.0-beta.23",
+        "@crxjs/vite-plugin": "^3.0.0",
         "@types/chrome": "^0.0.260",
-        "@types/node": "^20.10.0",
+        "@types/node": "^26.6.12",
         "sharp": "^0.35.3",
         "typescript": "^5.3.3",
-        "vite": "^5.0.10",
+        "vite": "^8.4.4",
         "vitest": "^4.1.10"
     },
     "dependencies": {
-        "@huggingface/transformers": "^4.2.0"
+        "@huggingface/transformers": "4.2.0"
+    },
+    "overrides": {
+        "@huggingface/transformers": {
+            "sharp": "^0.35.6",
+            "onnxruntime-node": {
+                "adm-zip": "^0.6.1"
+            }
+        }
     }
 }
