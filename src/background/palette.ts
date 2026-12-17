@@ -5,6 +5,7 @@
 
 import { logger } from '../shared/logger';
 import type { ContentRequest, TabData } from '../shared/messages';
+import { orderByRecency } from './recency';
 import { isRestrictedUrl } from './warming';
 
 const INJECT_SETTLE_MS = 100;
@@ -49,7 +50,11 @@ async function injectContentScript(tabId: number): Promise<boolean> {
 }
 
 async function openInTab(tabId: number, url: string | undefined, allTabs: chrome.tabs.Tab[]): Promise<void> {
-    const message: ContentRequest = { action: 'toggle-modal', tabs: toTabData(allTabs) };
+    // The palette opens on the active tab, so tabId is the one to demote.
+    const message: ContentRequest = {
+        action: 'toggle-modal',
+        tabs: toTabData(orderByRecency(allTabs, tabId)),
+    };
 
     try {
         await chrome.tabs.sendMessage(tabId, message);
