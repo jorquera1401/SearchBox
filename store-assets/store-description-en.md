@@ -9,7 +9,7 @@ Here are the main ways it improves your browsing:
 Ever lost a tab because you couldn't remember its exact title?
 
 Without Tab Wind: you search "GitHub" and only find tabs that say "GitHub".
-With Tab Wind: you can type vague concepts like "code", "social network" or "news", and the built-in AI model finds the right tab (for example, matching "code" with your GitHub or Stack Overflow tab), even when that word isn't in the title. It also works across languages: "budget" finds a tab titled "Presupuesto mensual". And it tells a half-typed word from a real query, so it doesn't throw random results at you while you're still typing.
+With Tab Wind: you can type vague concepts like "code", "social network" or "news", and the built-in AI model finds the right tab (for example, matching "code" with your GitHub or Stack Overflow tab), even when that word isn't in the title. With many tabs open, it also works across languages: "budget" can find a tab titled "Presupuesto mensual". And it tells a half-typed word from a real query, so it doesn't throw random results at you while you're still typing.
 
 2. ⚡️ Speed and workflow
 It's built keyboard-first.
