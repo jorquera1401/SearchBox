@@ -1,0 +1,2575 @@
+{
+  "tabs": [
+    {
+      "id": 1,
+      "title": "Add relative relevance cutoff for semantic ranking by migueljorquera · Pull Request #42 · migueljorquera/tab-wind-command",
+      "url": "https://github.com/migueljorquera/tab-wind-command/pull/42/files"
+    },
+    {
+      "id": 2,
+      "title": "Palette doesn't open on PDF viewer pages · Issue #37 · migueljorquera/tab-wind-command",
+      "url": "https://github.com/migueljorquera/tab-wind-command/issues/37"
+    },
+    {
+      "id": 3,
+      "title": "GitHub - huggingface/transformers.js: State-of-the-art Machine Learning for the web. Run 🤗 Transformers directly in your browser, with no need for a server!",
+      "url": "https://github.com/huggingface/transformers.js"
+    },
+    {
+      "id": 4,
+      "title": "Fix: Regenerate package-lock.json to actually satisfy npm ci · migueljorquera/tab-wind-command@8ea0755",
+      "url": "https://github.com/migueljorquera/tab-wind-command/actions/runs/12458963321/job/34776120458"
+    },
+    {
+      "id": 5,
+      "title": "javascript - How to use debounce with React hooks? - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/54666401/how-to-use-throttle-or-debounce-with-react-hook"
+    },
+    {
+      "id": 6,
+      "title": "google chrome extension - Manifest V3 service worker becomes inactive after 30 seconds - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/66618136/persistent-service-worker-in-chrome-extension"
+    },
+    {
+      "id": 7,
+      "title": "¿Cómo convertir un string a número en JavaScript? - Stack Overflow en español",
+      "url": "https://es.stackoverflow.com/questions/1173/como-convertir-un-string-a-numero-en-javascript"
+    },
+    {
+      "id": 8,
+      "title": "Array.prototype.reduce() - JavaScript | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce"
+    },
+    {
+      "id": 9,
+      "title": "useEffect – React",
+      "url": "https://react.dev/reference/react/useEffect"
+    },
+    {
+      "id": 10,
+      "title": "Built-in React Hooks – React",
+      "url": "https://react.dev/reference/react/hooks"
+    },
+    {
+      "id": 11,
+      "title": "vitest - npm",
+      "url": "https://www.npmjs.com/package/vitest"
+    },
+    {
+      "id": 12,
+      "title": "@huggingface/transformers - npm",
+      "url": "https://www.npmjs.com/package/@huggingface/transformers"
+    },
+    {
+      "id": 13,
+      "title": "Dashboard",
+      "url": "https://vercel.com/miguel-jorqueras-projects"
+    },
+    {
+      "id": 14,
+      "title": "Vite + React + TS",
+      "url": "http://localhost:5173/"
+    },
+    {
+      "id": 15,
+      "title": "chrome.offscreen  |  API  |  Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/extensions/reference/api/offscreen"
+    },
+    {
+      "id": 16,
+      "title": "Migrate to Manifest V3  |  Chrome Extensions  |  Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/extensions/develop/migrate"
+    },
+    {
+      "id": 17,
+      "title": "intfloat/multilingual-e5-small · Hugging Face",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-small"
+    },
+    {
+      "id": 18,
+      "title": "Transformers.js",
+      "url": "https://huggingface.co/docs/transformers.js/index"
+    },
+    {
+      "id": 19,
+      "title": "Chrome Web Store - Developer Dashboard",
+      "url": "https://chrome.google.com/webstore/devconsole/g04538127355411835577/items"
+    },
+    {
+      "id": 20,
+      "title": "Roadmap Q1 2027",
+      "url": "https://www.notion.so/andesdigital/Roadmap-Q1-2027-8f3a1c2e9b7d4e0fa1b2c3d4e5f60718"
+    },
+    {
+      "id": 21,
+      "title": "Notas de reunión – Sprint 14",
+      "url": "https://www.notion.so/andesdigital/Notas-de-reuni-n-Sprint-14-2b9e7d1f0a3c4b5d8e6f7a8b9c0d1e2f"
+    },
+    {
+      "id": 22,
+      "title": "Facturación 2026 - Google Sheets",
+      "url": "https://docs.google.com/spreadsheets/d/1qZx8Lw3Rk9vT2mN5pB7cH4jF6gD0sA1eYuIo/edit#gid=0"
+    },
+    {
+      "id": 23,
+      "title": "Presupuesto mensual hogar - Google Sheets",
+      "url": "https://docs.google.com/spreadsheets/d/1Hn4Pq7Vw2Xc9Lk3Jm8Rt5Ys6Uz0Ab1CdEfGh/edit#gid=1843920571"
+    },
+    {
+      "id": 24,
+      "title": "Untitled document - Google Docs",
+      "url": "https://docs.google.com/document/d/1Fv7Kp2Lq9Wx4Zm8Nt3Rb6Yc5Hd0Sj1GaQwEr/edit"
+    },
+    {
+      "id": 25,
+      "title": "Propuesta técnica - Andes Retail - Google Docs",
+      "url": "https://docs.google.com/document/d/1Ty6Ru3Ei8Wo2Pq5As9Df4Gh7Jk0Lz1XcVbNm/edit?tab=t.0"
+    },
+    {
+      "id": 26,
+      "title": "[TWC-128] Semantic search returns stale results after model switch - Jira",
+      "url": "https://andesdigital.atlassian.net/browse/TWC-128"
+    },
+    {
+      "id": 27,
+      "title": "ENG-412 Migrar autenticación a OAuth 2.0",
+      "url": "https://linear.app/andesdigital/issue/ENG-412/migrar-autenticacion-a-oauth-20"
+    },
+    {
+      "id": 28,
+      "title": "Inbox (12) - miguel.jorquera@gmail.com - Gmail",
+      "url": "https://mail.google.com/mail/u/0/#inbox"
+    },
+    {
+      "id": 29,
+      "title": "Your DigitalOcean invoice for November 2026 - miguel.jorquera@gmail.com - Gmail",
+      "url": "https://mail.google.com/mail/u/0/#inbox/FMfcgzQXJWDsKmPRnBvLhTqZcwXlJgZb"
+    },
+    {
+      "id": 30,
+      "title": "Inbox (3)",
+      "url": "https://outlook.office.com/mail/inbox"
+    },
+    {
+      "id": 31,
+      "title": "Google Calendar - Week of December 13, 2026",
+      "url": "https://calendar.google.com/calendar/u/0/r/week/2026/12/16"
+    },
+    {
+      "id": 32,
+      "title": "dev-backend (Channel) - Andes Digital - Slack",
+      "url": "https://app.slack.com/client/T03KQ8Z2M/C05R1VJ7N4P"
+    },
+    {
+      "id": 33,
+      "title": "Invoices – Stripe",
+      "url": "https://dashboard.stripe.com/invoices"
+    },
+    {
+      "id": 34,
+      "title": "Boletas de honorarios electrónicas - SII",
+      "url": "https://zeus.sii.cl/cvc_cgi/bte/bte_indiv_cons2"
+    },
+    {
+      "id": 35,
+      "title": "Auto A Escala 1:18 Rastar Ferrari Sf90 Stradale Rojo | MercadoLibre",
+      "url": "https://articulo.mercadolibre.cl/MLC-1498732651-auto-a-escala-118-rastar-ferrari-sf90-stradale-rojo-_JM"
+    },
+    {
+      "id": 36,
+      "title": "Rastar Escala 1:18 Mercedes-AMG F1 W11 Lewis Hamilton #44 | MercadoLibre",
+      "url": "https://articulo.mercadolibre.cl/MLC-2217465093-rastar-escala-118-mercedes-amg-f1-w11-lewis-hamilton-44-_JM"
+    },
+    {
+      "id": 37,
+      "title": "RASTAR Escala 1:18 Lamborghini Aventador SVJ Verde - Falabella.com",
+      "url": "https://www.falabella.com/falabella-cl/product/17045821/RASTAR-Escala-1-18-Lamborghini-Aventador-SVJ-Verde/17045821"
+    },
+    {
+      "id": 38,
+      "title": "Bburago 1:18 Red Bull Racing RB19 Max Verstappen Diecast Model Car : Amazon.com: Toys & Games",
+      "url": "https://www.amazon.com/Bburago-Red-Bull-Verstappen-Diecast/dp/B0C7KQ4ZJ2"
+    },
+    {
+      "id": 39,
+      "title": "Amazon.com: Logitech MX Keys S Wireless Keyboard, Low Profile, Backlit : Electronics",
+      "url": "https://www.amazon.com/Logitech-Wireless-Keyboard-Backlit-Bluetooth/dp/B0BKW3LB2B"
+    },
+    {
+      "id": 40,
+      "title": "Zapatillas Running Hombre Adidas Ultraboost Light | MercadoLibre",
+      "url": "https://articulo.mercadolibre.cl/MLC-1876543210-zapatillas-running-hombre-adidas-ultraboost-light-_JM"
+    },
+    {
+      "id": 41,
+      "title": "Smart TV Samsung 55\" Crystal UHD 4K DU7000 - Falabella.com",
+      "url": "https://www.falabella.com/falabella-cl/product/129384756/Smart-TV-Samsung-55-Crystal-UHD-4K-DU7000/129384757"
+    },
+    {
+      "id": 42,
+      "title": "Carrito de compras | Mercado Libre",
+      "url": "https://www.mercadolibre.cl/gz/cart/v2"
+    },
+    {
+      "id": 43,
+      "title": "Seguimiento de envíos | Correos de Chile",
+      "url": "https://www.correos.cl/seguimiento-en-linea?codigos=LP048392117CL"
+    },
+    {
+      "id": 44,
+      "title": "Qué es la computación cuántica y por qué Google dice haber logrado un avance histórico - BBC News Mundo",
+      "url": "https://www.bbc.com/mundo/articles/c4gx8z1y2v3o"
+    },
+    {
+      "id": 45,
+      "title": "Metro de Santiago confirma fecha de apertura de la Línea 7 - La Tercera",
+      "url": "https://www.latercera.com/nacional/noticia/metro-de-santiago-confirma-fecha-de-apertura-de-la-linea-7/ZQ4MXK2TLRB5VJ3/"
+    },
+    {
+      "id": 46,
+      "title": "La inteligencia artificial ya escribe la mitad del código en las grandes tecnológicas | Tecnología | EL PAÍS",
+      "url": "https://elpais.com/tecnologia/2026-12-14/la-inteligencia-artificial-ya-escribe-la-mitad-del-codigo-en-las-grandes-tecnologicas.html"
+    },
+    {
+      "id": 47,
+      "title": "Hacker News",
+      "url": "https://news.ycombinator.com/"
+    },
+    {
+      "id": 48,
+      "title": "Show HN: Local-first semantic search for your browser tabs | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=42381274"
+    },
+    {
+      "id": 49,
+      "title": "Chrome is getting Gemini Nano-powered features for everyone | The Verge",
+      "url": "https://www.theverge.com/2026/12/10/24318862/google-chrome-gemini-nano-on-device-ai-features"
+    },
+    {
+      "id": 50,
+      "title": "(2) Pan amasado chileno, receta de la abuela - YouTube",
+      "url": "https://www.youtube.com/watch?v=Qm3pX7vL2dE"
+    },
+    {
+      "id": 51,
+      "title": "Vite in 100 Seconds - YouTube",
+      "url": "https://www.youtube.com/watch?v=KCrXgy8qtjM"
+    },
+    {
+      "id": 52,
+      "title": "lofi hip hop radio 📚 beats to relax/study to - YouTube",
+      "url": "https://www.youtube.com/watch?v=jfKfPfyJRdk"
+    },
+    {
+      "id": 53,
+      "title": "Race Highlights | 2026 Abu Dhabi Grand Prix - YouTube",
+      "url": "https://www.youtube.com/watch?v=Zr8kT4wQx1M&t=42s"
+    },
+    {
+      "id": 54,
+      "title": "Rock Chileno Esencial | Spotify Playlist",
+      "url": "https://open.spotify.com/playlist/37i9dQZF1DX7Hk3BeLGmVx"
+    },
+    {
+      "id": 55,
+      "title": "Netflix",
+      "url": "https://www.netflix.com/watch/81708104?trackId=255824129"
+    },
+    {
+      "id": 56,
+      "title": "Abu Dhabi Grand Prix 2026 - F1 Race",
+      "url": "https://www.formula1.com/en/racing/2026/abu-dhabi"
+    },
+    {
+      "id": 57,
+      "title": "2026 DRIVER STANDINGS",
+      "url": "https://www.formula1.com/en/results/2026/drivers"
+    },
+    {
+      "id": 58,
+      "title": "Gran Premio de São Paulo 2026: horarios y dónde ver la carrera de F1 | AS Chile",
+      "url": "https://chile.as.com/motor/gran-premio-de-sao-paulo-2026-horarios-y-donde-ver-la-carrera-de-f1-n/"
+    },
+    {
+      "id": 59,
+      "title": "Ayrton Senna - Wikipedia, la enciclopedia libre",
+      "url": "https://es.wikipedia.org/wiki/Ayrton_Senna"
+    },
+    {
+      "id": 60,
+      "title": "Pastel de choclo: receta tradicional chilena paso a paso | Recetas Nestlé",
+      "url": "https://www.recetasnestle.cl/recetas/pastel-de-choclo"
+    },
+    {
+      "id": 61,
+      "title": "Colo-Colo vs. Universidad de Chile - Resumen y goles - ESPN",
+      "url": "https://www.espn.cl/futbol/partido/_/juegoId/712345/universidad-de-chile-colo-colo"
+    },
+    {
+      "id": 62,
+      "title": "Colo-Colo | Sitio Oficial",
+      "url": "https://www.colocolo.cl/"
+    },
+    {
+      "id": 63,
+      "title": "Tabla de posiciones - Liga de Primera 2026 - ANFP",
+      "url": "https://www.anfp.cl/tabla-de-posiciones/liga-de-primera"
+    },
+    {
+      "id": 64,
+      "title": "Morning Run | Run | Strava",
+      "url": "https://www.strava.com/activities/16234587912"
+    },
+    {
+      "id": 65,
+      "title": "Garmin Connect",
+      "url": "https://connect.garmin.com/modern/"
+    },
+    {
+      "id": 66,
+      "title": "Plan de entrenamiento para correr 10K en 8 semanas | Runner's World",
+      "url": "https://www.runnersworld.com/es/entrenamiento/a62817345/plan-10k-8-semanas/"
+    },
+    {
+      "id": 67,
+      "title": "Banco de Chile | Mi Banco",
+      "url": "https://portalpersonas.bancochile.cl/mibancochile/inicio"
+    },
+    {
+      "id": 68,
+      "title": "Vuelos de Santiago a Buenos Aires | LATAM Airlines",
+      "url": "https://www.latamairlines.com/cl/es/ofertas-vuelos?origin=SCL&outbound=2027-01-15T12%3A00%3A00.000Z&destination=EZE&inbound=2027-01-22T12%3A00%3A00.000Z&adt=2&cabin=Economy"
+    },
+    {
+      "id": 69,
+      "title": "Hotel Palermo Soho Suites, Buenos Aires – Updated 2027 Prices | Booking.com",
+      "url": "https://www.booking.com/hotel/ar/palermo-soho-suites.html?checkin=2027-01-15&checkout=2027-01-22&group_adults=2"
+    },
+    {
+      "id": 70,
+      "title": "Providencia, Santiago to Aeropuerto Internacional Arturo Merino Benítez - Google Maps",
+      "url": "https://www.google.com/maps/dir/Providencia,+Santiago/Aeropuerto+Internacional+Arturo+Merino+Ben%C3%ADtez/@-33.41,-70.72,12z"
+    },
+    {
+      "id": 71,
+      "title": "Pronóstico del tiempo para Santiago de Chile - Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Santiago+de+Chile-America+Sur-Chile-Region+Metropolitana-SCEL-1-18578.html"
+    },
+    {
+      "id": 72,
+      "title": "Buenos Aires, Argentina 10-Day Weather Forecast | Weather.com",
+      "url": "https://weather.com/weather/tenday/l/Buenos+Aires+Argentina"
+    },
+    {
+      "id": 73,
+      "title": "Jorge Constanzo | LinkedIn",
+      "url": "https://www.linkedin.com/in/jorge-constanzo-4b7a21153/"
+    },
+    {
+      "id": 74,
+      "title": "(5) Feed | LinkedIn",
+      "url": "https://www.linkedin.com/feed/"
+    },
+    {
+      "id": 75,
+      "title": "Debugging ONNX runtime wasm paths - Claude",
+      "url": "https://claude.ai/chat/7c1e9f2a-4b3d-4e8a-9f61-2d5c8b7a0e13"
+    },
+    {
+      "id": 76,
+      "title": "ChatGPT",
+      "url": "https://chatgpt.com/c/6758a1f2-93c4-8007-b1de-4f2a9c6e5d10"
+    },
+    {
+      "id": 77,
+      "title": "(4) WhatsApp",
+      "url": "https://web.whatsapp.com/"
+    },
+    {
+      "id": 78,
+      "title": "Google Traductor",
+      "url": "https://translate.google.com/?sl=en&tl=es&text=deployment&op=translate"
+    },
+    {
+      "id": 79,
+      "title": "My Drive - Google Drive",
+      "url": "https://drive.google.com/drive/my-drive"
+    },
+    {
+      "id": 80,
+      "title": "Curso de TypeScript desde cero - Platzi",
+      "url": "https://platzi.com/cursos/typescript/"
+    },
+    {
+      "id": 81,
+      "title": "Untitled – Figma",
+      "url": "https://www.figma.com/design/Xb7KpQ2rLm9Tz4Wc/Untitled?node-id=0-1"
+    }
+  ],
+  "queries": [
+    {
+      "id": "q001",
+      "q": "código",
+      "kind": "concept",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "acceptable": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        18,
+        17,
+        13,
+        19,
+        26,
+        27,
+        32,
+        51,
+        75,
+        76,
+        80,
+        46,
+        48
+      ],
+      "split": "tune",
+      "note": "repos and Q&A are where code lives; docs/tools only acceptable; elpais has the literal word but is a news article"
+    },
+    {
+      "id": "q002",
+      "q": "videos",
+      "kind": "concept",
+      "expected": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "acceptable": [
+        55
+      ],
+      "split": "tune",
+      "note": "netflix plays video but title is just \"Netflix\"; acceptable"
+    },
+    {
+      "id": "q003",
+      "q": "noticias",
+      "kind": "concept",
+      "expected": [
+        44,
+        45,
+        46,
+        47,
+        49
+      ],
+      "acceptable": [
+        48,
+        58,
+        61
+      ],
+      "split": "holdout",
+      "note": "HN front page is news, a single Show HN item is borderline"
+    },
+    {
+      "id": "q004",
+      "q": "compras",
+      "kind": "concept",
+      "expected": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "acceptable": [
+        68,
+        69,
+        43
+      ],
+      "split": "tune",
+      "note": "flight/hotel are purchases but not shopping; package tracking is post-purchase"
+    },
+    {
+      "id": "q005",
+      "q": "recetas",
+      "kind": "concept",
+      "expected": [
+        60,
+        50
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q006",
+      "q": "música",
+      "kind": "concept",
+      "expected": [
+        54,
+        52
+      ],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q007",
+      "q": "correo",
+      "kind": "concept",
+      "expected": [
+        28,
+        29,
+        30
+      ],
+      "acceptable": [
+        43
+      ],
+      "split": "tune",
+      "note": "\"Correos de Chile\" is postal mail, literal substring match but wrong sense"
+    },
+    {
+      "id": "q008",
+      "q": "news",
+      "kind": "concept",
+      "expected": [
+        44,
+        45,
+        46,
+        47,
+        49
+      ],
+      "acceptable": [
+        48,
+        58,
+        61
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q009",
+      "q": "shopping",
+      "kind": "concept",
+      "expected": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "acceptable": [
+        68,
+        69,
+        43
+      ],
+      "split": "holdout"
+    },
+    {
+      "id": "q010",
+      "q": "viajes",
+      "kind": "concept",
+      "expected": [
+        68,
+        69
+      ],
+      "acceptable": [
+        70,
+        72
+      ],
+      "split": "tune",
+      "note": "directions to the airport and destination weather are trip-adjacent"
+    },
+    {
+      "id": "q011",
+      "q": "finanzas",
+      "kind": "concept",
+      "expected": [
+        67,
+        23
+      ],
+      "acceptable": [
+        22,
+        33,
+        29,
+        34
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q012",
+      "q": "deportes",
+      "kind": "concept",
+      "expected": [
+        61,
+        62,
+        63,
+        56,
+        57,
+        58,
+        53
+      ],
+      "acceptable": [
+        64,
+        65,
+        66,
+        59,
+        40
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q013",
+      "q": "redes sociales",
+      "kind": "concept",
+      "expected": [
+        73,
+        74
+      ],
+      "acceptable": [
+        77
+      ],
+      "split": "holdout"
+    },
+    {
+      "id": "q014",
+      "q": "mensajes",
+      "kind": "concept",
+      "expected": [
+        77,
+        32
+      ],
+      "acceptable": [
+        28,
+        29,
+        30
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q015",
+      "q": "bugs",
+      "kind": "concept",
+      "expected": [
+        26,
+        2
+      ],
+      "acceptable": [
+        27,
+        75,
+        6,
+        4
+      ],
+      "split": "tune",
+      "note": "linear ticket is a migration, not a bug"
+    },
+    {
+      "id": "q016",
+      "q": "tickets",
+      "kind": "concept",
+      "expected": [
+        26,
+        27,
+        2
+      ],
+      "acceptable": [
+        68
+      ],
+      "split": "holdout",
+      "note": "flight tickets are the other sense of the word"
+    },
+    {
+      "id": "q017",
+      "q": "documentación",
+      "kind": "concept",
+      "expected": [
+        8,
+        9,
+        10,
+        15,
+        16,
+        18
+      ],
+      "acceptable": [
+        11,
+        12,
+        17,
+        3,
+        24,
+        25,
+        20,
+        21
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q018",
+      "q": "inteligencia artificial",
+      "kind": "concept",
+      "expected": [
+        75,
+        76,
+        17,
+        18,
+        3,
+        46,
+        49
+      ],
+      "acceptable": [
+        12,
+        26,
+        1,
+        48
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q019",
+      "q": "películas",
+      "kind": "concept",
+      "expected": [
+        55
+      ],
+      "acceptable": [],
+      "split": "holdout",
+      "note": "only the domain says it is Netflix"
+    },
+    {
+      "id": "q020",
+      "q": "ejercicio",
+      "kind": "concept",
+      "expected": [
+        64,
+        65,
+        66
+      ],
+      "acceptable": [
+        40
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q021",
+      "q": "maquetas",
+      "kind": "concept",
+      "expected": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "acceptable": [],
+      "split": "tune",
+      "note": "scale models; the word never appears in titles"
+    },
+    {
+      "id": "q022",
+      "q": "facturas",
+      "kind": "crosslingual",
+      "expected": [
+        22,
+        33,
+        29
+      ],
+      "acceptable": [
+        34
+      ],
+      "split": "tune",
+      "note": "Stripe \"Invoices\" and DigitalOcean invoice email are English; SII boletas are the Chilean freelancer equivalent"
+    },
+    {
+      "id": "q023",
+      "q": "invoice",
+      "kind": "crosslingual",
+      "expected": [
+        22,
+        33,
+        29
+      ],
+      "acceptable": [
+        34
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q024",
+      "q": "weather",
+      "kind": "crosslingual",
+      "expected": [
+        71,
+        72
+      ],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q025",
+      "q": "clima",
+      "kind": "crosslingual",
+      "expected": [
+        71,
+        72
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q026",
+      "q": "carrera",
+      "kind": "crosslingual",
+      "expected": [
+        56,
+        53,
+        58
+      ],
+      "acceptable": [
+        57,
+        64,
+        65,
+        66
+      ],
+      "split": "tune",
+      "note": "\"carrera\" also means a running race"
+    },
+    {
+      "id": "q027",
+      "q": "flights",
+      "kind": "crosslingual",
+      "expected": [
+        68
+      ],
+      "acceptable": [
+        69,
+        70
+      ],
+      "split": "holdout"
+    },
+    {
+      "id": "q028",
+      "q": "alojamiento",
+      "kind": "crosslingual",
+      "expected": [
+        69
+      ],
+      "acceptable": [
+        68
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q029",
+      "q": "teclado",
+      "kind": "crosslingual",
+      "expected": [
+        39
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q030",
+      "q": "shoes",
+      "kind": "crosslingual",
+      "expected": [
+        40
+      ],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q031",
+      "q": "budget",
+      "kind": "crosslingual",
+      "expected": [
+        23
+      ],
+      "acceptable": [
+        22,
+        67
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q032",
+      "q": "billing",
+      "kind": "crosslingual",
+      "expected": [
+        22,
+        33,
+        29
+      ],
+      "acceptable": [
+        34
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q033",
+      "q": "meeting notes",
+      "kind": "crosslingual",
+      "expected": [
+        21
+      ],
+      "acceptable": [
+        31,
+        20
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q034",
+      "q": "calendario",
+      "kind": "crosslingual",
+      "expected": [
+        31
+      ],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q035",
+      "q": "clasificación de pilotos",
+      "kind": "crosslingual",
+      "expected": [
+        57
+      ],
+      "acceptable": [
+        56,
+        53,
+        58
+      ],
+      "split": "tune",
+      "note": "ANFP standings are football, not drivers"
+    },
+    {
+      "id": "q036",
+      "q": "football",
+      "kind": "crosslingual",
+      "expected": [
+        61,
+        62,
+        63
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q037",
+      "q": "bread recipe",
+      "kind": "crosslingual",
+      "expected": [
+        50
+      ],
+      "acceptable": [
+        60
+      ],
+      "split": "holdout"
+    },
+    {
+      "id": "q038",
+      "q": "convert string to integer",
+      "kind": "crosslingual",
+      "expected": [
+        7
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q039",
+      "q": "translator",
+      "kind": "crosslingual",
+      "expected": [
+        78
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q040",
+      "q": "quantum computing",
+      "kind": "crosslingual",
+      "expected": [
+        44
+      ],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q041",
+      "q": "migrate authentication",
+      "kind": "crosslingual",
+      "expected": [
+        27
+      ],
+      "acceptable": [
+        16
+      ],
+      "split": "tune",
+      "note": "chrome_mv3 shares \"migrate\" but not auth"
+    },
+    {
+      "id": "q042",
+      "q": "jorge",
+      "kind": "entity",
+      "expected": [
+        73
+      ],
+      "acceptable": [],
+      "split": "tune",
+      "note": "\"miguel.jorquera\" in Gmail titles shares the \"jor\" prefix only"
+    },
+    {
+      "id": "q043",
+      "q": "notion",
+      "kind": "entity",
+      "expected": [
+        20,
+        21
+      ],
+      "acceptable": [],
+      "split": "tune",
+      "note": "titles carry no \"Notion\"; only the domain does"
+    },
+    {
+      "id": "q044",
+      "q": "colo colo",
+      "kind": "entity",
+      "expected": [
+        62,
+        61
+      ],
+      "acceptable": [
+        63
+      ],
+      "split": "holdout"
+    },
+    {
+      "id": "q045",
+      "q": "rastar",
+      "kind": "entity",
+      "expected": [
+        35,
+        36,
+        37
+      ],
+      "acceptable": [
+        38
+      ],
+      "split": "tune",
+      "note": "Bburago is a competing scale-model brand"
+    },
+    {
+      "id": "q046",
+      "q": "ferrari",
+      "kind": "entity",
+      "expected": [
+        35
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q047",
+      "q": "hamilton",
+      "kind": "entity",
+      "expected": [
+        36
+      ],
+      "acceptable": [
+        57
+      ],
+      "split": "holdout"
+    },
+    {
+      "id": "q048",
+      "q": "verstappen",
+      "kind": "entity",
+      "expected": [
+        38
+      ],
+      "acceptable": [
+        57,
+        56,
+        53
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q049",
+      "q": "senna",
+      "kind": "entity",
+      "expected": [
+        59
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q050",
+      "q": "github",
+      "kind": "entity",
+      "expected": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q051",
+      "q": "mercadolibre",
+      "kind": "entity",
+      "expected": [
+        35,
+        36,
+        40,
+        42
+      ],
+      "acceptable": [],
+      "split": "tune",
+      "note": "cart title spells it \"Mercado Libre\""
+    },
+    {
+      "id": "q052",
+      "q": "falabella",
+      "kind": "entity",
+      "expected": [
+        37,
+        41
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q053",
+      "q": "latam",
+      "kind": "entity",
+      "expected": [
+        68
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q054",
+      "q": "hugging face",
+      "kind": "entity",
+      "expected": [
+        17,
+        18,
+        3,
+        12
+      ],
+      "acceptable": [],
+      "split": "holdout",
+      "note": "npm @huggingface and the GitHub huggingface/ repo count"
+    },
+    {
+      "id": "q055",
+      "q": "universidad de chile",
+      "kind": "entity",
+      "expected": [
+        61
+      ],
+      "acceptable": [
+        63,
+        62
+      ],
+      "split": "tune",
+      "note": "Banco de Chile shares \"de Chile\" but is unrelated"
+    },
+    {
+      "id": "q056",
+      "q": "andes retail",
+      "kind": "entity",
+      "expected": [
+        25
+      ],
+      "acceptable": [],
+      "split": "tune",
+      "note": "Slack \"Andes Digital\" is the employer, not the client"
+    },
+    {
+      "id": "q057",
+      "q": "openai",
+      "kind": "entity",
+      "expected": [
+        76
+      ],
+      "acceptable": [
+        75
+      ],
+      "split": "holdout"
+    },
+    {
+      "id": "q058",
+      "q": "abu dhabi",
+      "kind": "entity",
+      "expected": [
+        56,
+        53
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q059",
+      "q": "buenos aires",
+      "kind": "entity",
+      "expected": [
+        68,
+        69,
+        72
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q060",
+      "q": "f1",
+      "kind": "entity",
+      "expected": [
+        56,
+        57,
+        58,
+        53
+      ],
+      "acceptable": [
+        36,
+        38,
+        59
+      ],
+      "split": "holdout",
+      "note": "toy F1 cars literally say F1 but the user wants racing"
+    },
+    {
+      "id": "q061",
+      "q": "digitalocean",
+      "kind": "entity",
+      "expected": [
+        29
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q062",
+      "q": "react hooks",
+      "kind": "literal",
+      "expected": [
+        10,
+        5
+      ],
+      "acceptable": [
+        9
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q063",
+      "q": "pull request",
+      "kind": "literal",
+      "expected": [
+        1
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q064",
+      "q": "pan amasado",
+      "kind": "literal",
+      "expected": [
+        50
+      ],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q065",
+      "q": "pastel de choclo",
+      "kind": "literal",
+      "expected": [
+        60
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q066",
+      "q": "manifest v3",
+      "kind": "literal",
+      "expected": [
+        6,
+        16
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q067",
+      "q": "service worker",
+      "kind": "literal",
+      "expected": [
+        6
+      ],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q068",
+      "q": "tabla de posiciones",
+      "kind": "literal",
+      "expected": [
+        63
+      ],
+      "acceptable": [
+        57
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q069",
+      "q": "pronóstico",
+      "kind": "literal",
+      "expected": [
+        71
+      ],
+      "acceptable": [
+        72
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q070",
+      "q": "facturación",
+      "kind": "literal",
+      "expected": [
+        22
+      ],
+      "acceptable": [
+        33,
+        29,
+        34
+      ],
+      "split": "holdout"
+    },
+    {
+      "id": "q071",
+      "q": "notas de reunión",
+      "kind": "literal",
+      "expected": [
+        21
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q072",
+      "q": "google sheets",
+      "kind": "literal",
+      "expected": [
+        22,
+        23
+      ],
+      "acceptable": [
+        79
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q073",
+      "q": "google docs",
+      "kind": "literal",
+      "expected": [
+        24,
+        25
+      ],
+      "acceptable": [
+        79
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q074",
+      "q": "untitled",
+      "kind": "literal",
+      "expected": [
+        24,
+        81
+      ],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q075",
+      "q": "stack overflow",
+      "kind": "literal",
+      "expected": [
+        5,
+        6,
+        7
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q076",
+      "q": "useeffect",
+      "kind": "literal",
+      "expected": [
+        9
+      ],
+      "acceptable": [
+        10
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q077",
+      "q": "plan de entrenamiento",
+      "kind": "literal",
+      "expected": [
+        66
+      ],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q078",
+      "q": "computación cuántica",
+      "kind": "literal",
+      "expected": [
+        44
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q079",
+      "q": "race highlights",
+      "kind": "literal",
+      "expected": [
+        53
+      ],
+      "acceptable": [
+        56
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q080",
+      "q": "boletas de honorarios",
+      "kind": "literal",
+      "expected": [
+        34
+      ],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q081",
+      "q": "offscreen",
+      "kind": "literal",
+      "expected": [
+        15
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q082",
+      "q": "githbu",
+      "kind": "typo",
+      "expected": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q083",
+      "q": "notoin",
+      "kind": "typo",
+      "expected": [
+        20,
+        21
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q084",
+      "q": "recta",
+      "kind": "typo",
+      "expected": [
+        9,
+        10,
+        14,
+        5
+      ],
+      "acceptable": [],
+      "split": "holdout",
+      "note": "every tab with \"React\" in the title"
+    },
+    {
+      "id": "q085",
+      "q": "spotfy",
+      "kind": "typo",
+      "expected": [
+        54
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q086",
+      "q": "youtbe",
+      "kind": "typo",
+      "expected": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q087",
+      "q": "mercadolirbe",
+      "kind": "typo",
+      "expected": [
+        35,
+        36,
+        40,
+        42
+      ],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q088",
+      "q": "linkedn",
+      "kind": "typo",
+      "expected": [
+        73,
+        74
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q089",
+      "q": "facturasion",
+      "kind": "typo",
+      "expected": [
+        22
+      ],
+      "acceptable": [
+        33,
+        29,
+        34
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q090",
+      "q": "ratsar",
+      "kind": "typo",
+      "expected": [
+        35,
+        36,
+        37
+      ],
+      "acceptable": [
+        38
+      ],
+      "split": "holdout"
+    },
+    {
+      "id": "q091",
+      "q": "calnedar",
+      "kind": "typo",
+      "expected": [
+        31
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q092",
+      "q": "whastapp",
+      "kind": "typo",
+      "expected": [
+        77
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q093",
+      "q": "pronóstcio",
+      "kind": "typo",
+      "expected": [
+        71
+      ],
+      "acceptable": [
+        72
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q094",
+      "q": "vercell",
+      "kind": "typo",
+      "expected": [
+        13
+      ],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q095",
+      "q": "netflx",
+      "kind": "typo",
+      "expected": [
+        55
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q096",
+      "q": "hugginface",
+      "kind": "typo",
+      "expected": [
+        17,
+        18,
+        3,
+        12
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q097",
+      "q": "colo cola",
+      "kind": "typo",
+      "expected": [
+        62,
+        61
+      ],
+      "acceptable": [
+        63
+      ],
+      "split": "holdout"
+    },
+    {
+      "id": "q098",
+      "q": "stak overflow",
+      "kind": "typo",
+      "expected": [
+        5,
+        6,
+        7
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q099",
+      "q": "gmial",
+      "kind": "typo",
+      "expected": [
+        28,
+        29
+      ],
+      "acceptable": [
+        30
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q100",
+      "q": "autom",
+      "kind": "partial",
+      "expected": [
+        35,
+        37
+      ],
+      "acceptable": [
+        36,
+        38,
+        4
+      ],
+      "split": "tune",
+      "note": "intent \"automóvil\"; \"automatización\" (CI) kept acceptable"
+    },
+    {
+      "id": "q101",
+      "q": "factu",
+      "kind": "partial",
+      "expected": [
+        22,
+        33,
+        29
+      ],
+      "acceptable": [
+        34
+      ],
+      "split": "tune",
+      "note": "intent facturas/facturación, same as the full word"
+    },
+    {
+      "id": "q102",
+      "q": "notic",
+      "kind": "partial",
+      "expected": [
+        44,
+        45,
+        46,
+        47,
+        49
+      ],
+      "acceptable": [
+        48,
+        58,
+        61
+      ],
+      "split": "holdout"
+    },
+    {
+      "id": "q103",
+      "q": "youtu",
+      "kind": "partial",
+      "expected": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q104",
+      "q": "githu",
+      "kind": "partial",
+      "expected": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q105",
+      "q": "rast",
+      "kind": "partial",
+      "expected": [
+        35,
+        36,
+        37
+      ],
+      "acceptable": [
+        38
+      ],
+      "split": "holdout"
+    },
+    {
+      "id": "q106",
+      "q": "presu",
+      "kind": "partial",
+      "expected": [
+        23
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q107",
+      "q": "calen",
+      "kind": "partial",
+      "expected": [
+        31
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q108",
+      "q": "linke",
+      "kind": "partial",
+      "expected": [
+        73,
+        74
+      ],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q109",
+      "q": "spoti",
+      "kind": "partial",
+      "expected": [
+        54
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q110",
+      "q": "merca",
+      "kind": "partial",
+      "expected": [
+        35,
+        36,
+        40,
+        42
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q111",
+      "q": "colo",
+      "kind": "partial",
+      "expected": [
+        62,
+        61
+      ],
+      "acceptable": [
+        63
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q112",
+      "q": "vuel",
+      "kind": "partial",
+      "expected": [
+        68
+      ],
+      "acceptable": [
+        69
+      ],
+      "split": "holdout"
+    },
+    {
+      "id": "q113",
+      "q": "recet",
+      "kind": "partial",
+      "expected": [
+        60,
+        50
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q114",
+      "q": "pronó",
+      "kind": "partial",
+      "expected": [
+        71
+      ],
+      "acceptable": [
+        72
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q115",
+      "q": "trans",
+      "kind": "partial",
+      "expected": [
+        18,
+        3,
+        12
+      ],
+      "acceptable": [
+        17,
+        78
+      ],
+      "split": "holdout",
+      "note": "intent \"transformers\"; translate.google.com also prefixes"
+    },
+    {
+      "id": "q116",
+      "q": "zapat",
+      "kind": "partial",
+      "expected": [
+        40
+      ],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q117",
+      "q": "entren",
+      "kind": "partial",
+      "expected": [
+        66
+      ],
+      "acceptable": [
+        64,
+        65
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q118",
+      "q": "stack",
+      "kind": "partial",
+      "expected": [
+        5,
+        6,
+        7
+      ],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q119",
+      "q": "jardinería",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q120",
+      "q": "seguros de auto",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q121",
+      "q": "cryptocurrency",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q122",
+      "q": "dentista",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q123",
+      "q": "mascotas",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q124",
+      "q": "yoga",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q125",
+      "q": "videojuegos",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q126",
+      "q": "astronomía",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q127",
+      "q": "django",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q128",
+      "q": "kubernetes",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q129",
+      "q": "boda",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q130",
+      "q": "horóscopo",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q131",
+      "q": "farmacia",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q132",
+      "q": "clases de piano",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q133",
+      "q": "terremoto",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q134",
+      "q": "nft",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q135",
+      "q": "fotografía",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q136",
+      "q": "nba",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q137",
+      "q": "rust lifetimes",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "holdout"
+    },
+    {
+      "id": "q138",
+      "q": "receta de sushi",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "tune",
+      "note": "recipes are open but none is sushi"
+    },
+    {
+      "id": "q139",
+      "q": "golf",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q140",
+      "q": "biblioteca municipal",
+      "kind": "nomatch",
+      "expected": [],
+      "acceptable": [],
+      "split": "tune"
+    },
+    {
+      "id": "q141",
+      "q": "trabajo",
+      "kind": "broad",
+      "expected": [
+        20,
+        21,
+        22,
+        25,
+        26,
+        27,
+        30,
+        31,
+        32
+      ],
+      "acceptable": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        28,
+        29,
+        24,
+        33,
+        34,
+        79,
+        73,
+        74,
+        81,
+        75,
+        76
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q142",
+      "q": "ocio",
+      "kind": "broad",
+      "expected": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        61,
+        62,
+        63
+      ],
+      "acceptable": [
+        50,
+        60,
+        64,
+        65,
+        66,
+        59,
+        35,
+        36,
+        37,
+        38,
+        69,
+        68,
+        47,
+        44,
+        45,
+        46,
+        49
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q143",
+      "q": "entretenimiento",
+      "kind": "broad",
+      "expected": [
+        55,
+        54,
+        52,
+        53,
+        50
+      ],
+      "acceptable": [
+        56,
+        57,
+        58,
+        61,
+        62,
+        63,
+        59,
+        51,
+        47
+      ],
+      "split": "holdout"
+    },
+    {
+      "id": "q144",
+      "q": "dev",
+      "kind": "broad",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        26
+      ],
+      "acceptable": [
+        27,
+        32,
+        51,
+        75,
+        76,
+        80,
+        47,
+        48,
+        81,
+        46
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q145",
+      "q": "hobbies",
+      "kind": "broad",
+      "expected": [
+        56,
+        57,
+        58,
+        53,
+        59,
+        35,
+        36,
+        37,
+        38,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        60,
+        50
+      ],
+      "acceptable": [
+        40,
+        54,
+        52,
+        55
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q146",
+      "q": "google",
+      "kind": "broad",
+      "expected": [
+        22,
+        23,
+        24,
+        25,
+        28,
+        29,
+        31,
+        70,
+        78,
+        79
+      ],
+      "acceptable": [
+        19,
+        15,
+        16,
+        49,
+        44,
+        6
+      ],
+      "split": "holdout"
+    },
+    {
+      "id": "q147",
+      "q": "extensión de chrome",
+      "kind": "broad",
+      "expected": [
+        15,
+        16,
+        6,
+        19,
+        1,
+        2,
+        4,
+        26
+      ],
+      "acceptable": [
+        17,
+        18,
+        3,
+        12,
+        49,
+        75,
+        48
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q148",
+      "q": "pendientes",
+      "kind": "broad",
+      "expected": [
+        28,
+        30,
+        26,
+        27,
+        2,
+        31
+      ],
+      "acceptable": [
+        29,
+        1,
+        77,
+        32,
+        74,
+        42,
+        20,
+        21,
+        43
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q149",
+      "q": "chile",
+      "kind": "broad",
+      "expected": [
+        45,
+        61,
+        62,
+        63,
+        67,
+        34,
+        60,
+        50,
+        54,
+        71,
+        58,
+        43
+      ],
+      "acceptable": [
+        35,
+        36,
+        40,
+        42,
+        37,
+        41,
+        68,
+        70
+      ],
+      "split": "holdout"
+    },
+    {
+      "id": "q150",
+      "q": "tecnología",
+      "kind": "broad",
+      "expected": [
+        46,
+        49,
+        44,
+        47,
+        48
+      ],
+      "acceptable": [
+        39,
+        41,
+        51,
+        75,
+        76
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q151",
+      "q": "productividad",
+      "kind": "broad",
+      "expected": [
+        20,
+        21,
+        31,
+        79,
+        24,
+        25,
+        22,
+        23,
+        28,
+        30,
+        32,
+        27,
+        26
+      ],
+      "acceptable": [
+        29,
+        81,
+        75,
+        76
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q152",
+      "q": "aprender",
+      "kind": "broad",
+      "expected": [
+        80,
+        51,
+        8,
+        9,
+        10
+      ],
+      "acceptable": [
+        5,
+        6,
+        7,
+        15,
+        16,
+        18,
+        66,
+        75,
+        76,
+        78,
+        17
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q153",
+      "q": "frontend",
+      "kind": "broad",
+      "expected": [
+        9,
+        10,
+        14,
+        51,
+        5,
+        8
+      ],
+      "acceptable": [
+        13,
+        81,
+        11,
+        80,
+        7
+      ],
+      "split": "holdout"
+    },
+    {
+      "id": "q154",
+      "q": "machine learning",
+      "kind": "broad",
+      "expected": [
+        17,
+        18,
+        3,
+        12
+      ],
+      "acceptable": [
+        26,
+        1,
+        48,
+        75,
+        76,
+        46,
+        49
+      ],
+      "split": "tune"
+    },
+    {
+      "id": "q155",
+      "q": "personal",
+      "kind": "broad",
+      "expected": [
+        67,
+        23,
+        28,
+        77,
+        68,
+        69,
+        70
+      ],
+      "acceptable": [
+        29,
+        71,
+        72,
+        64,
+        65,
+        66,
+        42,
+        43,
+        73,
+        74,
+        31,
+        79,
+        60,
+        50,
+        54,
+        55,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "split": "tune"
+    }
+  ]
+}
