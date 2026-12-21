@@ -15,9 +15,12 @@ env.useBrowserCache = true;
 
 const wasmBackend = env.backends?.onnx?.wasm;
 if (wasmBackend) {
-    // Without a local path the runtime imports its loader from a CDN, which the
-    // extension CSP blocks. vite.config.ts puts the binaries in ort/.
-    wasmBackend.wasmPaths = chrome.runtime.getURL('ort/');
+    // Only the .wasm binary is given, never a path prefix or a .mjs URL: that
+    // makes ORT use the JS glue already embedded in its bundle instead of
+    // import()ing a loader by URL. The Web Store rejected 1.3.0 as remotely
+    // hosted code over exactly that path (and transformers' jsdelivr default,
+    // which vite.config.ts strips). The binary is data, shipped in ort/.
+    wasmBackend.wasmPaths = { wasm: chrome.runtime.getURL('ort/ort-wasm-simd-threaded.wasm') };
     wasmBackend.numThreads = 1;
 }
 

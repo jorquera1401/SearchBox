@@ -62,17 +62,26 @@ injected into `<all_urls>`, so it instantiates once per open tab — hosting the
 model there would load a copy per tab. The offscreen document is the only
 single shared context available in MV3.
 
-**`env.backends.onnx.wasm.wasmPaths` must point inside the extension.** Left
-unset, the ONNX runtime dynamically imports its loader from the jsdelivr CDN,
-which the extension CSP blocks. It surfaces as the unhelpful
-`no available backend found`. `vite.config.ts` copies the binaries to `ort/`.
+**No code may load from outside the package — the Web Store checks the source,
+not the behaviour.** 1.3.0 was rejected as remotely hosted code (Blue Argon)
+over lines that never ran: transformers' jsdelivr default for `wasmPaths`, and
+ORT's `import()` of its JS glue by URL. Two parts keep it out:
 
-**Which ORT binary gets used is only knowable by watching the Network tab.** It
-depends on the ORT build and on the browser. Measured: the wasm-only build (what
-`vite.config.ts` aliases to) fetches the plain `ort-wasm-simd-threaded.*`; the
-WebGPU build fetched `asyncify` instead. `jspi` also ships as insurance for
-browsers exposing `WebAssembly.Suspending`. Three attempts were lost to
-reasoning about this instead of measuring it — do not repeat that.
+- `embedder.ts` sets `wasmPaths = { wasm: <ort/...wasm> }`: the binary only,
+  never a prefix or an `.mjs`. ORT then uses the glue embedded in its bundle
+  and fetches just the `.wasm`, which is data. A prefix or `.mjs` URL brings
+  back the `import()` path.
+- `vite.config.ts`'s `strip-remote-code` patches those lines out at build
+  time, and fails the build if a patch stops matching exactly once (a library
+  update) or if any chunk contains a code CDN or an `import()` of a computed
+  URL. If it fails after an upgrade, re-patch; do not loosen the check.
+
+**Which ORT binary gets used is only knowable by watching the Network tab.**
+Measured in Chrome 156, with JSPI available, by running the built offscreen
+bundle on localhost with a stubbed `chrome`: with `{ wasm }` and the embedded
+glue, the only runtime request is `ort/ort-wasm-simd-threaded.wasm`, so that is
+the only file shipped. Earlier, three attempts were lost to reasoning about
+this instead of measuring it — do not repeat that.
 
 **`numThreads = 1`.** Multi-threaded WASM needs `SharedArrayBuffer`, which
 needs COOP/COEP headers that extension pages do not have.

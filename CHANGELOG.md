@@ -20,6 +20,7 @@
 
 ### Other
 - **Ko-fi support link.** It appears on the welcome page and in the palette footer. Nothing loads from ko-fi.com until the link is clicked.
+- **No remotely hosted code.** The ONNX Runtime and transformers.js code paths that could load code from a CDN or by URL are stripped at build time. They never ran, but the Web Store rejected the first 1.3.0 submission over them. The package now ships only the WebAssembly binary, about 16 MB smaller unpacked.
 - **Build and security.**
   - Built with Node 26 LTS, vite 8 and @crxjs/vite-plugin 3.
   - npm audit findings went from 20 to 4 moderate (build-time only).
